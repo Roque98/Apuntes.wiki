@@ -1,5 +1,8 @@
 # SECCION 2
 
+## Regresar al Home
+[HOME VISUAL STUDIO CODE](https://github.com/Roque98/Apuntes/wiki/Home-visual-studio-code) 
+
 ## Ordenar lineas
 
     alt + ↑ / alt + ↓
