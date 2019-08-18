@@ -1,9 +1,7 @@
-# SECCION 2
+# SECCION 4
 
 ## Regresar al Home
 [HOME VISUAL STUDIO CODE](https://github.com/Roque98/Apuntes/wiki/Home-visual-studio-code) 
-
-# Seccion 4
 
 ## Definiciones
 
