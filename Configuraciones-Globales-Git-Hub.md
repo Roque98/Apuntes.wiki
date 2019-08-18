@@ -1,4 +1,4 @@
-#Configuraciones globales
+# Configuraciones globales
 
 > Permite ver las configuraciones globales hechas
 
