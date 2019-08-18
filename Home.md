@@ -10,7 +10,7 @@ Concentrar en una **ubicación externa** resumenes de las partes mas relevantes 
 3. Ionic
 4. Redux
 5. Sockets
-6. [Visual Studio code] (https://github.com/Roque98/Apuntes/wiki/Home-visual-studio-code)
+6. [Visual Studio code](https://github.com/Roque98/Apuntes/wiki/Home-visual-studio-code)
 
 ## Lenguaje y Editor de texto
 
