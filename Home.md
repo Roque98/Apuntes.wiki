@@ -1,8 +1,7 @@
 # Bienvenido Ángel David
 
-## Objetivo del repositorio
-
-Concentrar en una **ubicación externa** mis apuntes en forma digital.
+## Objetivo de esta wiki
+Concentrar en una **ubicación externa** resumenes de las partes mas relevantes del curso
 
 ### Los cursos acerca de los cuales tomare nota son los siguientes
 
