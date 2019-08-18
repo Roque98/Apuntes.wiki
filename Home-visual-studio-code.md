@@ -8,4 +8,4 @@ Este es un indice del resumen de todas las secciones del curso de visual studio 
 
 ## Indice
 
-[SECCION 1](https://github.com/Roque98/Apuntes/wiki/VSC-Seccion-2) Mnipulacion de lineas y ventanas
+[SECCION 2](https://github.com/Roque98/Apuntes/wiki/VSC-Seccion-2) Mnipulacion de lineas y ventanas
