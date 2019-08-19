@@ -1,3 +1,6 @@
+# Regresar al home
+[regresar](https://github.com/Roque98/Apuntes/wiki/Home-Github)
+
 # Inicio repositorio
 
 ## Iniciar un repositorio local
