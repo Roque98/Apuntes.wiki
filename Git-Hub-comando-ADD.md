@@ -1,3 +1,6 @@
+# Regresar al home
+[Regresar](https://github.com/Roque98/Apuntes/wiki)
+
 # Formas de agreagar archivos al staged
 
 Agregar solo un archivo
