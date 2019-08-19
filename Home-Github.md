@@ -1,4 +1,6 @@
+## Regresar al 
 
-# Esta pagina es un indice para consultar el contenido sobre GitHub
-
-1. Mostrar version y mostrar la ayuda [link](https://github.com/Roque98/Apuntes/wiki/Versión-de-GitHub-y---help)
+# Indice
+1. MOSTRAR VERSION Y MOSTRAR AYUDA [link](https://github.com/Roque98/Apuntes/wiki/Versi%C3%B3n-de-GitHub-y---help)
+2. Todo sobre add [link](https://github.com/Roque98/Apuntes/wiki/Versi%C3%B3n-de-GitHub-y---help)
+3. Todo sobre commits [link](https://github.com/Roque98/Apuntes/wiki/Versi%C3%B3n-de-GitHub-y---help)
