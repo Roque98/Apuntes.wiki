@@ -1,5 +1,8 @@
 # INICIO
 
+## Regresar al home
+[Home GitHub](https://github.com/Roque98/Apuntes/wiki/Home-Github)
+
 ## Primeros comandos
 
 ### git --version
