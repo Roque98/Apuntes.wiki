@@ -27,3 +27,9 @@
 > Muestra todos los commits hechos 
 
     git log
+
+## Git checkout
+
+>Para restaurar todos los cambios hechos desde el ultimo commit
+
+    git checkout -- .
