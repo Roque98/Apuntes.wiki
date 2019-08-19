@@ -1,4 +1,5 @@
-## Regresar al 
+## Regresar al Home
+[home](https://github.com/Roque98/Apuntes/wiki)
 
 # Indice
 1. MOSTRAR VERSION Y MOSTRAR AYUDA [link](https://github.com/Roque98/Apuntes/wiki/Versi%C3%B3n-de-GitHub-y---help)
